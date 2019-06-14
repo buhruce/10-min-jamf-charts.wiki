@@ -8,6 +8,7 @@
 7. Open terminal and run ./search.sh
 8. Open index.html in safair and make it full screen.
 9. Present to your c levels and look like a genius.
+![](https://github.com/buhruce/10-min-jamf-charts/blob/master/images/imacchart.png?raw=true)
 
 
 
