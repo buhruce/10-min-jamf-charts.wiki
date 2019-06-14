@@ -4,7 +4,7 @@
 
 # Instructions
 1. Create a Jamf Pro account with read access to **Advanced Computer Searches**
-2. Create 4 Computer searches specifying each OS. Notate the ID number in URL. For EOL use less than 10.12
+2. Create 4 Computer searches specifying each OS your tracking. Notate the ID number in URL.
 ![](https://github.com/buhruce/10-min-jamf-charts/blob/master/images/advancedsearchmojave.png?raw=true)
 3. Clone/Download the repository.
 4. Edit variables in `search.sh`.
